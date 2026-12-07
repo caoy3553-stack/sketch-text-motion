@@ -1,0 +1,4 @@
+interface:
+  display_name: "手写文字动画"
+  short_description: "生成手写风格的关键词与细箭头动画，按口播分句同步入场和停留时长"
+  default_prompt: "使用 $sketch-text-motion，把这段口播做成手写文字和细箭头动画，按分句同步画面。"
