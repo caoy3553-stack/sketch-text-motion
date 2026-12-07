@@ -1,0 +1,14 @@
+{
+  "name": "sketch-text-motion",
+  "version": "0.1.0",
+  "description": "Handwritten Chinese text-and-arrow motion skill, timed to narration",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "demo": "node scripts/render.mjs --input examples/demo.json --out output/demo.mp4",
+    "stills": "node scripts/render.mjs --input examples/demo.json --out output/demo.mp4 --stills",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": { "@napi-rs/canvas": "1.1.1" }
+}
