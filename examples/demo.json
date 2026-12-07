@@ -1,0 +1,38 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 14,
+  "theme": { "topReserve": 66, "bottomReserve": 120 },
+  "scenes": [
+    {
+      "type": "sequence", "start": 0, "end": 4.6,
+      "nodes": [
+        { "id": "understand", "text": "理解需求", "at": 0.25 },
+        { "id": "analyze", "text": "拆解问题", "at": 1.4 },
+        { "id": "plan", "text": "形成方案", "at": 2.7 }
+      ]
+    },
+    {
+      "type": "branch", "start": 4.6, "end": 9,
+      "sources": [
+        { "id": "understand", "text": "理解需求" },
+        { "id": "analyze", "text": "拆解问题" },
+        { "id": "plan", "text": "形成方案" }
+      ],
+      "targets": [
+        { "id": "data", "text": "数据分析", "at": 5.15 },
+        { "id": "tools", "text": "工具应用", "at": 6.3 },
+        { "id": "service", "text": "客户沟通", "at": 7.4 }
+      ]
+    },
+    {
+      "type": "merge", "start": 9, "end": 14,
+      "inputs": [
+        { "id": "goal", "text": "客户目标", "at": 9.3 },
+        { "id": "limits", "text": "业务约束", "at": 10.4 }
+      ],
+      "output": { "id": "result", "text": "服务方案", "at": 11.6, "eyebrow": "可执行的", "eyebrowAt": 11.2 }
+    }
+  ]
+}
